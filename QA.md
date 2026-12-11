@@ -160,7 +160,7 @@ No dependency changes, repository creation, Git push, or deployment were perform
 
 ## Profile content update — 6 November 2026
 
-- The owner-specified internship period is **09 May 2026 – 09 Nov 2026**, with HTML `datetime` values `2026-05-09` and `2026-11-09`.
+- The verified internship period is **09 June 2026 – 09 December 2026**, with HTML `datetime` values `2026-06-09` and `2026-12-09`.
 - The status is explicitly **Completed QA Internship**, independent of the browser's current date. About and Experience describe completed work at Sri Lanka Telecom (SLT), with responsibilities in past tense.
 - The central location is **Maharagama, Sri Lanka**, used by Hero, About, Contact, and Footer. Page and sharing metadata were updated too; no structured-data block exists.
 - Removed the previous tagline, its decorative line and wrapper, its sharing-title variation, and unused styling. A case-insensitive source/documentation search found no remaining references or old location/date/status values.

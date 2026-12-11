@@ -2091,3 +2091,191 @@ a.contact-row:hover strong {
     scroll-behavior: auto !important;
   }
 }
+
+/* SLT internship detail layout */
+.experience-grid {
+  align-items: start;
+}
+.experience-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+.experience-actions .button {
+  min-height: 44px;
+  padding: 11px 15px;
+  gap: 10px;
+  font-size: 11px;
+}
+.experience-connect {
+  background: #3269e8;
+  border-color: #3269e8;
+  color: #fff;
+}
+.experience-connect:hover {
+  background: #2458cb;
+  border-color: #2458cb;
+}
+.experience-download {
+  background: #ffffff12;
+  border-color: #9dbce580;
+  color: #e5efff;
+}
+.experience-download:hover {
+  background: #ffffff20;
+  border-color: #bfd4f5;
+  color: #fff;
+}
+.experience-card-top {
+  flex-wrap: wrap;
+}
+.experience-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 12px;
+}
+.experience-facts .experience-date {
+  margin: 0;
+}
+.experience-duration,
+.experience-issued {
+  color: #c1cddd;
+  font-size: 10px;
+}
+.experience-duration {
+  padding: 4px 9px;
+  border: 1px solid var(--experience-border);
+  border-radius: 999px;
+  color: #e4edff;
+}
+.experience-issued {
+  flex-basis: 100%;
+  color: #a3b6d0;
+}
+.experience-subsection {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--experience-border);
+}
+.experience-subsection > h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #eaf1ff;
+  font: 650 13px/1.4 var(--heading);
+}
+.experience-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  list-style: none;
+}
+.experience-projects li {
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--glass-on-dark-border);
+  border-radius: 9px;
+  background: #ffffff0a;
+  color: #e0eaff;
+  font-size: 11px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.experience-responsibilities {
+  display: grid;
+  gap: 15px;
+  padding-left: 20px;
+  color: #a8c4f6;
+}
+.experience-responsibilities li {
+  padding-left: 3px;
+}
+.experience-responsibilities li::marker {
+  color: #9fc0ff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.experience-responsibilities h5,
+.experience-skill-group h5,
+.experience-activities-title {
+  color: #e1ebff;
+  font: 650 11px/1.5 var(--heading);
+}
+.experience-responsibilities p {
+  margin-top: 4px;
+  color: #c1cddd;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.experience-skill-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 12px;
+}
+.experience-skill-group {
+  min-width: 0;
+}
+.experience-skill-group h5 {
+  margin-bottom: 6px;
+  color: #afc4e4;
+  font-size: 10px;
+}
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+}
+.experience-tags li {
+  max-width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--glass-on-dark-border);
+  border-radius: 999px;
+  background: #ffffff0c;
+  color: #e0eaff;
+  font-size: 9px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.experience-activities-title {
+  margin: 17px 0 7px;
+}
+.experience-discretion {
+  margin-top: 16px;
+}
+@media (max-width: 768px) {
+  .experience-actions {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .experience-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .experience-actions .button {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .experience-projects,
+  .experience-skill-groups {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .experience-card-top {
+    align-items: flex-start;
+  }
+  .experience-date {
+    gap: 6px;
+    font-size: 10px;
+  }
+}
+
+.experience-skill-group h5 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
