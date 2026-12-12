@@ -705,27 +705,6 @@ ul {
   margin-top: 7px;
   flex-wrap: wrap;
 }
-.experience-activities {
-  margin: 24px 0 18px;
-  padding: 19px 0 0 14px;
-  border-top: 1px solid var(--experience-border);
-  list-style: disc;
-  color: #d4ddeb;
-}
-.experience-activities li {
-  font-size: 11px;
-  padding-left: 4px;
-  line-height: 1.8;
-  margin-bottom: 7px;
-}
-.experience-activities li::marker {
-  color: #84abf6;
-}
-.experience-discretion {
-  color: #a3b6d0;
-  font-size: 9px;
-}
-
 /* Projects */
 .section-header-row {
   display: flex;
@@ -2185,68 +2164,7 @@ a.contact-row:hover strong {
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
-.experience-responsibilities {
-  display: grid;
-  gap: 15px;
-  padding-left: 20px;
-  color: #a8c4f6;
-}
-.experience-responsibilities li {
-  padding-left: 3px;
-}
-.experience-responsibilities li::marker {
-  color: #9fc0ff;
-  font-size: 11px;
-  font-weight: 700;
-}
-.experience-responsibilities h5,
-.experience-skill-group h5,
-.experience-activities-title {
-  color: #e1ebff;
-  font: 650 11px/1.5 var(--heading);
-}
-.experience-responsibilities p {
-  margin-top: 4px;
-  color: #c1cddd;
-  font-size: 11px;
-  line-height: 1.7;
-}
-.experience-skill-groups {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px 12px;
-}
-.experience-skill-group {
-  min-width: 0;
-}
-.experience-skill-group h5 {
-  margin-bottom: 6px;
-  color: #afc4e4;
-  font-size: 10px;
-}
-.experience-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  list-style: none;
-}
-.experience-tags li {
-  max-width: 100%;
-  padding: 5px 8px;
-  border: 1px solid var(--glass-on-dark-border);
-  border-radius: 999px;
-  background: #ffffff0c;
-  color: #e0eaff;
-  font-size: 9px;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-.experience-activities-title {
-  margin: 17px 0 7px;
-}
-.experience-discretion {
-  margin-top: 16px;
-}
+
 @media (max-width: 768px) {
   .experience-actions {
     margin-top: 20px;
@@ -2261,8 +2179,7 @@ a.contact-row:hover strong {
     justify-content: space-between;
     width: 100%;
   }
-  .experience-projects,
-  .experience-skill-groups {
+  .experience-projects {
     grid-template-columns: minmax(0, 1fr);
   }
   .experience-card-top {
@@ -2272,10 +2189,4 @@ a.contact-row:hover strong {
     gap: 6px;
     font-size: 10px;
   }
-}
-
-.experience-skill-group h5 {
-  display: flex;
-  align-items: center;
-  gap: 6px;
 }

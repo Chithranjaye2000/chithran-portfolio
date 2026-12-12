@@ -1,15 +1,4 @@
-import {
-  ArrowUpRight,
-  Braces,
-  BriefcaseBusiness,
-  CalendarDays,
-  Download,
-  FileText,
-  Gauge,
-  Globe2,
-  Smartphone,
-  Workflow,
-} from 'lucide-react'
+import { ArrowUpRight, BriefcaseBusiness, CalendarDays, Download, FileText } from 'lucide-react'
 import { SectionHeading } from '../ui/Primitives'
 import { TimelineRail } from '../ui/MotionDecor'
 
@@ -25,52 +14,6 @@ const projects = [
   'sDESK',
   'Digital Customer Onboarding',
   'Sales Incentive Automation',
-]
-
-const responsibilities = [
-  {
-    title: 'Functional, Regression and Validation Testing',
-    detail:
-      'Performed functional, regression, and validation testing across four SLT projects. Designed test cases, executed scenarios, identified defects, and documented results.',
-  },
-  {
-    title: 'Requirements Analysis and Test Case Design',
-    detail:
-      'Reviewed BRD and SRS documents, analysed requirements, prepared Requirements Traceability Matrices (RTMs), and developed test cases to verify requirement coverage.',
-  },
-  {
-    title: 'API Testing and UI Test Automation',
-    detail:
-      'Conducted API testing using Postman and REST Assured. Performed UI test automation across all four projects using Playwright, Selenium, Java, Maven, and Cucumber.',
-  },
-  {
-    title: 'Performance, Mobile and Cross-Browser Testing',
-    detail:
-      'Explored performance, mobile, and cross-browser testing using Apache JMeter, Appium, and BrowserStack. Managed test activities and defects using JIRA and maintained execution evidence using Allure Reports.',
-  },
-]
-
-const skillGroups = [
-  { title: 'API Testing', Icon: Braces, tools: ['Postman', 'REST Assured'] },
-  {
-    title: 'UI Automation',
-    Icon: Workflow,
-    tools: ['Playwright', 'Selenium', 'Java', 'Maven', 'Cucumber'],
-  },
-  { title: 'Performance Testing', Icon: Gauge, tools: ['Apache JMeter'] },
-  { title: 'Mobile Testing', Icon: Smartphone, tools: ['Appium'] },
-  { title: 'Cross-Browser Testing', Icon: Globe2, tools: ['BrowserStack'] },
-  { title: 'Test Management and Reporting', Icon: FileText, tools: ['JIRA', 'Allure Reports'] },
-]
-
-const qaActivities = [
-  'Functional Testing',
-  'Regression Testing',
-  'Validation Testing',
-  'Test Case Design',
-  'Requirements Analysis',
-  'RTM Preparation',
-  'Defect Reporting',
 ]
 
 export default function Experience() {
@@ -149,46 +92,6 @@ export default function Experience() {
               <ul className="experience-projects">
                 {projects.map((project) => (
                   <li key={project}>{project}</li>
-                ))}
-              </ul>
-            </section>
-
-            <section
-              className="experience-subsection"
-              aria-labelledby="experience-responsibilities-title"
-            >
-              <h4 id="experience-responsibilities-title">Responsibilities</h4>
-              <ol className="experience-responsibilities">
-                {responsibilities.map(({ title, detail }) => (
-                  <li key={title}>
-                    <h5>{title}</h5>
-                    <p>{detail}</p>
-                  </li>
-                ))}
-              </ol>
-            </section>
-
-            <section className="experience-subsection" aria-labelledby="experience-tools-title">
-              <h4 id="experience-tools-title">Technical Skills and Tools</h4>
-              <div className="experience-skill-groups">
-                {skillGroups.map(({ title, Icon, tools }) => (
-                  <div className="experience-skill-group" key={title}>
-                    <h5>
-                      <Icon size={13} aria-hidden="true" />
-                      {title}
-                    </h5>
-                    <ul className="experience-tags" aria-label={title}>
-                      {tools.map((tool) => (
-                        <li key={tool}>{tool}</li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-              <h5 className="experience-activities-title">QA Activities</h5>
-              <ul className="experience-tags experience-activity-tags">
-                {qaActivities.map((activity) => (
-                  <li key={activity}>{activity}</li>
                 ))}
               </ul>
             </section>
